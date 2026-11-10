@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact — Pairstack · What are we building?</title>
+  <meta name="description" content="Send a project brief, ask about adding engineers, or start a partnership conversation. Personal reply within one business day.">
+  <meta name="theme-color" content="#0b0c0b">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Pairstack">
+  <meta property="og:title" content="Contact — Pairstack">
+  <meta property="og:description" content="Tell us what you need. Alex replies personally within one business day.">
+  <meta property="og:image" content="assets/img/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Geist:wght@300..700&family=Geist+Mono:wght@400..600&display=swap">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="assets/js/main.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" data-header>
+    <div class="container site-header__inner">
+      <a class="brand" href="index.html" aria-label="Pairstack home">
+        <svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true"><path class="mark-you" d="M14.5 1.84a13 13 0 0 0 0 25.82z"/><path class="mark-us" d="M17.5 4.34a13 13 0 0 1 0 25.82z"/></svg>
+        <span>Pairstack</span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="about.html">About</a>
+        <a href="partnership.html">Partnership</a>
+        <a href="contact.html" aria-current="page">Contact</a>
+      </nav>
+      <div class="site-header__actions">
+        <a class="btn btn--ghost btn--sm header-cta" href="https://wa.me/639000000000" target="_blank" rel="noopener">WhatsApp us</a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" data-menu-toggle>
+          <span class="sr-only">Open menu</span>
+          <span class="menu-toggle__bars" aria-hidden="true"><i></i><i></i></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-nav" id="mobile-nav">
+    <nav aria-label="Mobile">
+      <a class="mobile-nav__link" href="index.html"><span>01</span>Home</a>
+      <a class="mobile-nav__link" href="services.html"><span>02</span>Services</a>
+      <a class="mobile-nav__link" href="about.html"><span>03</span>About</a>
+      <a class="mobile-nav__link" href="partnership.html"><span>04</span>Partnership</a>
+      <a class="mobile-nav__link" href="contact.html" aria-current="page"><span>05</span>Contact</a>
+    </nav>
+    <div class="mobile-nav__foot">
+      <a class="btn btn--primary btn--block" href="https://wa.me/639000000000" target="_blank" rel="noopener">WhatsApp us <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <p>whatsapp · +63 900 000 0000 · philippines, utc+8</p>
+    </div>
+  </div>
+
+  <main id="main">
+
+    <section class="page-hero" aria-labelledby="page-title">
+      <div class="hero__bg" aria-hidden="true"></div>
+      <div class="container">
+        <p class="crumb" data-intro><a href="index.html">pairstack</a><span aria-hidden="true">/</span><span aria-current="page">contact</span></p>
+        <h1 class="page-hero__title" id="page-title" data-intro style="--d:1">What are we <span class="hl hl--us">building</span>?</h1>
+        <p class="lede page-hero__lede" data-intro style="--d:2">Tell us what you need, any constraints, and when you need it by. Alex reads every message and replies personally <span class="hl hl--trust">within one business day</span>.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-label="Enquiry form and contact details">
+      <div class="container contact-layout">
+
+        <form class="card form-card" data-contact-form data-endpoint="" data-whatsapp="639000000000" data-email="hello@example.com" novalidate data-reveal>
+          <p class="eyebrow"><span class="eyebrow__num">01</span>project brief</p>
+          <h2>Your project, in brief</h2>
+          <p class="form-card__sub">Two minutes is plenty. Starred fields (<span class="accent">*</span>) are required.</p>
+
+          <div class="form__grid">
+            <div class="field">
+              <label class="field__label" for="f-name">your name <i>*</i></label>
+              <input class="input" id="f-name" name="name" type="text" autocomplete="name" maxlength="120" placeholder="Sam Rivera" required data-validate aria-describedby="f-name-err">
+              <p class="field__error" id="f-name-err">We need a name to reply to.</p>
+            </div>
+            <div class="field">
+              <label class="field__label" for="f-email">email <i>*</i></label>
+              <input class="input" id="f-email" name="email" type="email" autocomplete="email" maxlength="200" placeholder="name@company.com" required data-validate aria-describedby="f-email-err">
+              <p class="field__error" id="f-email-err">That email doesn't look right.</p>
+            </div>
+            <div class="field field--full">
+              <label class="field__label" for="f-company">company</label>
+              <input class="input" id="f-company" name="company" type="text" autocomplete="organization" maxlength="160" placeholder="Your company (optional)">
+            </div>
+
+            <fieldset class="fieldset field--full">
+              <legend class="field__label">what do you need? <i>*</i></legend>
+              <div class="radio-chips">
+                <label class="radio-chip"><input type="radio" name="topic" value="project" checked><span>A new project</span></label>
+                <label class="radio-chip"><input type="radio" name="topic" value="partnership"><span>50/50 partnership</span></label>
+                <label class="radio-chip"><input type="radio" name="topic" value="team"><span>Engineers for my team</span></label>
+                <label class="radio-chip"><input type="radio" name="topic" value="other"><span>Something else</span></label>
+              </div>
+            </fieldset>
+
+            <div class="field">
+              <label class="field__label" for="f-service">which service?</label>
+              <select class="input" id="f-service" name="service">
+                <option value="">Choose one (optional)</option>
+                <option data-slug="web-applications">Web applications</option>
+                <option data-slug="ai-engineering">AI &amp; LLM engineering</option>
+                <option data-slug="mobile">Mobile apps</option>
+                <option data-slug="cloud-devops">Cloud &amp; DevOps</option>
+                <option data-slug="data-automation">Data &amp; automation</option>
+                <option data-slug="dedicated-team">Dedicated engineers</option>
+              </select>
+            </div>
+            <div class="field">
+              <label class="field__label" for="f-budget">rough budget</label>
+              <select class="input" id="f-budget" name="budget">
+                <option value="">Choose one (optional)</option>
+                <option>Under $2k</option>
+                <option>$2k – $5k</option>
+                <option>$5k – $15k</option>
+                <option>$15k – $50k</option>
+                <option>$50k+</option>
+                <option>Not sure yet</option>
+              </select>
+            </div>
+            <div class="field field--full">
+              <label class="field__label" for="f-message">tell us more <i>*</i></label>
+              <textarea class="input" id="f-message" name="message" rows="6" minlength="10" maxlength="5000" placeholder="What should it do, who will use it, and how will you know it's finished?" required data-validate aria-describedby="f-message-err"></textarea>
+              <p class="field__error" id="f-message-err">Add a sentence or two (10+ characters) so we can reply properly.</p>
+            </div>
+          </div>
+
+          <div class="hp" aria-hidden="true">
+            <label for="f-gotcha">Leave this field empty</label>
+            <input id="f-gotcha" name="_gotcha" type="text" tabindex="-1" autocomplete="off">
+          </div>
+
+          <div class="form__foot">
+            <button class="btn btn--primary" type="submit">Send message <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+            <p>Your details are used only to answer this message.</p>
+          </div>
+          <div class="form-status" role="status" aria-live="polite" data-form-status></div>
+        </form>
+
+        <aside class="aside" data-reveal style="--d:1">
+          <div class="card aside-card">
+            <h2>Prefer to message directly?</h2>
+            <ul class="info-list">
+              <li>
+                <span class="icon-tile"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 11.5a8 8 0 0 1-11.9 7L4 19.5l1.1-4.3A8 8 0 1 1 20.5 11.5z"/><path d="M8.5 11.5h.01M12.5 11.5h.01M16.5 11.5h.01"/></svg></span>
+                <div><small>whatsapp</small><a href="https://wa.me/639000000000" target="_blank" rel="noopener">+63 900 000 0000</a></div>
+              </li>
+              <li>
+                <span class="icon-tile"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6.5 8.5 6.5 8.5-6.5"/></svg></span>
+                <div><small>email</small><a href="mailto:hello@example.com">hello@example.com</a></div>
+              </li>
+              <li>
+                <span class="icon-tile"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span>
+                <div><small>based in</small><strong>Philippines · PHT (UTC+8)</strong></div>
+              </li>
+            </ul>
+            <div class="times">
+              <div><small>our time · manila</small><strong data-clock="Asia/Manila">--:--</strong></div>
+              <div><small>your time</small><strong data-clock-local>--:--</strong></div>
+            </div>
+          </div>
+
+          <div class="card aside-card">
+            <h3>After you hit send</h3>
+            <ol class="next-steps">
+              <li><span>01</span><span>Alex reads it and replies <span class="hl hl--trust">within one business day</span>.</span></li>
+              <li><span>02</span><span>We book a <span class="hl hl--us">30-minute call</span> to understand the project.</span></li>
+              <li><span>03</span><span>You receive a <span class="hl hl--deal">written scope and fixed quote</span>, typically within 3 working days.</span></li>
+            </ol>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand" href="index.html" aria-label="Pairstack home">
+            <svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true"><path class="mark-you" d="M14.5 1.84a13 13 0 0 0 0 25.82z"/><path class="mark-us" d="M17.5 4.34a13 13 0 0 1 0 25.82z"/></svg>
+            <span>Pairstack</span>
+          </a>
+          <p>A software and AI studio in the Philippines, building for clients and partners around the world.</p>
+          <p class="footer-clock"><span class="pulse"></span>manila · <span data-clock="Asia/Manila">utc+8</span></p>
+        </div>
+        <nav class="footer-col" aria-label="Footer">
+          <p class="footer-col__title">site</p>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="partnership.html">Partnership</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+        <div class="footer-col">
+          <p class="footer-col__title">work with us</p>
+          <ul>
+            <li><a href="contact.html?topic=project">Start a project</a></li>
+            <li><a href="contact.html?topic=team">Add engineers to your team</a></li>
+            <li><a href="partnership.html">50/50 partnership</a></li>
+            <li><a href="services.html#ai-engineering">AI engineering</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <p class="footer-col__title">contact</p>
+          <ul>
+            <li><a href="https://wa.me/639000000000" target="_blank" rel="noopener">WhatsApp +63 900 000 0000</a></li>
+            <li><a href="mailto:hello@example.com">hello@example.com</a></li>
+            <li>Philippines · PHT (UTC+8)</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© <span data-year>2026</span> Pairstack. Registered in the Philippines.</p>
+        <a href="#top">Back to top <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></a>
+      </div>
+      <p class="footer-wordmark" aria-hidden="true">pairstack</p>
+    </div>
+  </footer>
+</body>
+</html>
