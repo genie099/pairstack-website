@@ -159,13 +159,12 @@
 
   /* ---------- Live clocks ---------- */
   var clockEls = $$('[data-clock]');
-  var localEls = $$('[data-clock-local]');
-  if (clockEls.length || localEls.length) {
+  if (clockEls.length) {
     var formatters = {};
     var formatterFor = function (tz) {
       if (!(tz in formatters)) {
         try {
-          formatters[tz] = new Intl.DateTimeFormat('en-US', { timeZone: tz || undefined, hour: 'numeric', minute: '2-digit' });
+          formatters[tz] = new Intl.DateTimeFormat('en-US', { timeZone: tz, hour: 'numeric', minute: '2-digit' });
         } catch (err) {
           formatters[tz] = null;
         }
@@ -176,10 +175,6 @@
       var now = new Date();
       clockEls.forEach(function (el) {
         var f = formatterFor(el.getAttribute('data-clock') || 'Asia/Manila');
-        if (f) el.textContent = f.format(now).toLowerCase();
-      });
-      localEls.forEach(function (el) {
-        var f = formatterFor('');
         if (f) el.textContent = f.format(now).toLowerCase();
       });
     };
